@@ -7,7 +7,7 @@
 
  - GUI application that allows you to store a person with his date of birth, and automatically assignment date of Name-Day.
  - The Czech calendar is used in the application. To change it, it is necessary to overwrite the csv file _(Birthday_NameDay\All_Name_Day.csv)_. The write format must be preserved _(Name;dd.mm.yyyy)_.
- - You must [add](https://www.jetbrains.com/help/idea/javafx.html#add-javafx-lib) to run the application in your IDE. 
+ - You must [add](https://www.jetbrains.com/help/idea/javafx.html#add-javafx-lib) the JavaFX library﻿ to run the application in your IDE. 
 
 
 
