@@ -1,4 +1,4 @@
-# Birthday-NameDay-JavaFX wiki!
+# Birthday-NameDay-JavaFX
 
 
 
